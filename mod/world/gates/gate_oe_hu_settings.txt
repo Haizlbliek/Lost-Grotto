@@ -1,0 +1,5 @@
+Palette: 609
+Effects: Fog-0-20-20, SilenceWater-1-1035-161, 
+PlacedObjects: LightFixture><179.6546><337.1758><RedLight~17.32051~-10~50, LightFixture><798.0476><338.0558><RedLight~17.32051~-10~98, ExitSymbolShelter><736.9444><107.9531><, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><742.3295><561.4335><0.4130435><1.9, OMNI><AM_IND-DeepHum.ogg><766.8394><404.679><0.173913><1, OMNI><SO_SFX-DataStream.ogg><735.6628><455.6161><0.3695652><1, 
+FadePalette: 10, 0.7608696
